@@ -28,3 +28,6 @@ __pycache__/
 *.pyc
 .env
 report.pdf
+frontend/node_modules/
+backend/__pycache__/
+frontend/dist/
