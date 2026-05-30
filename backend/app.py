@@ -9,7 +9,10 @@ from ats import calculate_ats_score
 from jd_extractor import extract_keywords
 
 from auth import auth
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
 
 app = Flask(__name__)
 
@@ -120,7 +123,7 @@ def analyze():
         response = requests.post(
             url="https://openrouter.ai/api/v1/chat/completions",
             headers={
-                "Authorization": "Bearer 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",
+                "Authorization": f"Bearer {os.getenv('OPENROUTER_API_KEY')}",
                 "Content-Type": "application/json"
             },
             json={

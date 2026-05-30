@@ -4,7 +4,10 @@ from flask_bcrypt import Bcrypt
 import jwt
 import datetime
 import certifi
+import os
+from dotenv import load_dotenv
 
+load_dotenv()
 
 auth = Blueprint("auth", __name__)
 
@@ -13,9 +16,7 @@ bcrypt = Bcrypt()
 
 # MongoDB Connection
 client = MongoClient(
-
-    "mongodb://sandhyapulivarthi6_db_user:G1g0Fkx2PY5iC0h9@ac-ro55stj-shard-00-00.ctvdjr9.mongodb.net:27017,ac-ro55stj-shard-00-01.ctvdjr9.mongodb.net:27017,ac-ro55stj-shard-00-02.ctvdjr9.mongodb.net:27017/?ssl=true&replicaSet=atlas-v9k3gd-shard-0&authSource=admin&appName=Cluster0",
-
+    f"mongodb://sandhyapulivarthi6_db_user:{os.getenv('MONGODB_PASSWORD')}@ac-ro55stj-shard-00-00.ctvdjr9.mongodb.net:27017,ac-ro55stj-shard-00-01.ctvdjr9.mongodb.net:27017,ac-ro55stj-shard-00-02.ctvdjr9.mongodb.net:27017/?ssl=true&replicaSet=atlas-v9k3gd-shard-0&authSource=admin&appName=Cluster0",
     tlsCAFile=certifi.where()
 )
 
