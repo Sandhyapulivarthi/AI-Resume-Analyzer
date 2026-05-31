@@ -1,16 +1,80 @@
-# React + Vite
+# AI Resume Analyzer
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+An AI-powered Resume Analyzer built using React, Flask, MongoDB, and OpenRouter AI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+* User Authentication (Login & Signup)
+* Resume Upload
+* ATS Score Calculation
+* AI-Based Resume Suggestions
+* Missing Skills Detection
+* PDF Report Generation
+* MongoDB Integration
+* OpenRouter AI Integration
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+### Frontend
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+* React
+* CSS
+
+### Backend
+
+* Flask
+* Python
+
+### Database
+
+* MongoDB
+
+### AI
+
+* OpenRouter API
+
+---
+
+## Project Screenshots
+
+### Login Page
+
+![Login](screenshots/resume analyzer results1.png)
+
+---
+
+### Signup Page
+
+![Signup](screenshots/resume analyzer results2.png)
+
+---
+
+### Resume Upload Dashboard
+
+![Dashboard](screenshots/resume analyzer results3.png)
+
+---
+
+### Job Description Upload
+
+![JD Upload](screenshots/resume analyzer results4.png)
+
+---
+
+### ATS Score Result
+
+![ATS Result](screenshots/resume analyzer results5.png)
+
+---
+
+### PDF Report
+
+![PDF Report](screenshots/resume analyzer results6.png)
+
+---
+
+## GitHub Repository
+
+https://github.com/Sandhyapulivarthi/AI-Resume-Analyzer
